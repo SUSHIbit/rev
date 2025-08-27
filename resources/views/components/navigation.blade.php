@@ -25,9 +25,9 @@
                         Dashboard
                     </a>
                     
-                    <a href="#" 
+                    <a href="{{ route('cafes.index') }}" 
                        class="text-slate-600 hover:text-slate-900 px-3 py-2 text-sm font-medium transition-colors">
-                        Discover
+                        Discover Cafes
                     </a>
 
                     <!-- User Dropdown -->
@@ -89,6 +89,9 @@
                     </div>
                 @else
                     <!-- Guest Navigation -->
+                    <a href="{{ route('cafes.index') }}" class="text-slate-600 hover:text-slate-900 px-3 py-2 text-sm font-medium transition-colors">
+                        Discover Cafes
+                    </a>
                     <a href="{{ route('login') }}" class="text-slate-600 hover:text-slate-900 px-3 py-2 text-sm font-medium transition-colors">
                         Login
                     </a>
@@ -131,8 +134,8 @@
                 <a href="{{ route('dashboard') }}" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
                     Dashboard
                 </a>
-                <a href="#" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
-                    Discover
+                <a href="{{ route('cafes.index') }}" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
+                    Discover Cafes
                 </a>
                 <a href="#" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
                     My Profile
@@ -147,6 +150,9 @@
                     </button>
                 </form>
             @else
+                <a href="{{ route('cafes.index') }}" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
+                    Discover Cafes
+                </a>
                 <a href="{{ route('login') }}" class="block px-3 py-2 text-slate-700 hover:text-slate-900 font-medium">
                     Login
                 </a>
